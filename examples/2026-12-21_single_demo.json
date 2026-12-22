@@ -1,0 +1,32 @@
+{
+  "mode": "single",
+  "masthead": "港樓財經特刊 · 2026.12.21",
+  "stamp": "三折賤賣",
+  "show_crash_arrow": true,
+  "photos": [
+    {
+      "path": "/Users/lxd/.gemini/antigravity/scratch/hk-property-workflow/daily/2026-12-21_assets/neo_ext1.jpg",
+      "crop": [0.02, 0.0, 0.92, 0.88],
+      "caption": "觀塘・綠景NEO實拍"
+    },
+    {
+      "path": "/Users/lxd/.gemini/antigravity/scratch/hk-property-workflow/daily/2026-12-21_assets/the_center.jpg",
+      "crop": [0.10, 0.05, 0.90, 0.72],
+      "caption": "中環中心實拍"
+    },
+    {
+      "path": "/Users/lxd/.gemini/antigravity/scratch/hk-property-workflow/daily/2026-12-21_assets/person_kingboard.jpg",
+      "crop": [0.18, 0.04, 0.95, 0.92],
+      "caption": "建滔主席張國榮"
+    }
+  ],
+  "headline": "香港商廈大逃殺！90億變27億爆截胡",
+  "sub_banner": "中環中心頂層9年慘蝕3.5億・債仔與接管人角力升溫",
+  "pills": [
+    {"label": "綠景NEO銀主盤", "value": "90億→27億", "highlight": true},
+    {"label": "中環中心79樓", "value": "9年蝕3.5億", "highlight": true},
+    {"label": "1個月HIBOR", "value": "企穩3.77厘", "highlight": false}
+  ],
+  "bottom_hook": "商廈三折價係見底執平貨，定係火燒連環船？",
+  "output": "/Users/lxd/.gemini/antigravity/scratch/hk-property-workflow/daily/2026-12-21_cover_single_demo.jpg"
+}
