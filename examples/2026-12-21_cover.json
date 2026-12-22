@@ -1,0 +1,35 @@
+{
+  "masthead": "港樓財經頭版 · 2026.12.21",
+  "left_stamp": "三折賤賣",
+  "left_kicker": "觀塘百億銀主盤爆競投變數",
+  "left_title": "綠景商廈突爆變數",
+  "left_big_num": "90億變27億",
+  "left_subbar": "中環中心頂層9年慘蝕3.5億",
+  "show_crash_arrow": true,
+  "left_photos": [
+    {
+      "path": "/Users/lxd/.gemini/antigravity/scratch/hk-property-workflow/daily/2026-12-21_assets/neo_ext1.jpg",
+      "crop": [0.02, 0.0, 0.92, 0.88],
+      "caption": "觀塘・綠景NEO實拍"
+    },
+    {
+      "path": "/Users/lxd/.gemini/antigravity/scratch/hk-property-workflow/daily/2026-12-21_assets/the_center.jpg",
+      "crop": [0.12, 0.05, 0.88, 0.72],
+      "caption": "中環中心實拍"
+    }
+  ],
+  "right_top_photo": {
+    "path": "/Users/lxd/.gemini/antigravity/scratch/hk-property-workflow/daily/2026-12-21_assets/meifoo_estate.jpg",
+    "crop": [0.0, 0.12, 1.0, 0.88],
+    "caption": "美孚新邨實拍"
+  },
+  "right_badge": "加息冰封",
+  "right_line1": "十大屋苑週末",
+  "right_line2": "僅錄5宗",
+  "right_bottom_photo": {
+    "path": "/Users/lxd/.gemini/antigravity/scratch/hk-property-workflow/daily/2026-12-21_assets/sincere_central.jpg",
+    "crop": [0.0, 0.34, 1.0, 0.72]
+  },
+  "right_footer": "百年先施中環店年底結業",
+  "output": "/Users/lxd/.gemini/antigravity/scratch/hk-property-workflow/daily/2026-12-21_cover.jpg"
+}
